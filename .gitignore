@@ -1,0 +1,10 @@
+# OS & System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+CHANGELOG.md
+GUIDA_ESAME.md
+PRESET.md
+README.md
